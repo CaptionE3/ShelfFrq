@@ -1,7 +1,7 @@
 
 public class Shop{
     private Shelf[] shelfArray;
-    
+
     public int getPossibleAssemblies(){
         
 
@@ -13,7 +13,7 @@ public class Shop{
 
 
 
-class Shelf
+ class Shelf
 {
 /**
 * Returns the number of axles on the shelf,
