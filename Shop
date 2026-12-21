@@ -3,7 +3,15 @@ public class Shop{
     private Shelf[] shelfArray;
 
     public int getPossibleAssemblies(){
-        
+        int result=0;
+        int wheels=0;
+        int axles=0;
+     for(int i=0; i<shelfArray.length; i++){
+        shelf s = shelfArray[i];
+        wheels+=shelfArray[i].getNumWheels();
+        axles+=s.getNumAxles;
+
+     }
 
     }
 
