@@ -14,7 +14,7 @@ public class Shop{
      }
 
     }
-
+   
     result=(wheels/2)/axles;
     return result;
 }
